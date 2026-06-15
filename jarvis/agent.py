@@ -16,7 +16,7 @@ planner = BuiltInPlanner(
 )
 
 root_agent = Agent(
-    model=LiteLlm(model="ollama_chat/qwen3.5:0.8b"),
+    model=LiteLlm(model="ollama_chat/qwen3:0.6b"),
     name='jarvis',
     description='A helpful assistant for user questions.',
     instruction=SYSTEM_PROMPT,
