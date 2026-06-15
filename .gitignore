@@ -44,4 +44,4 @@ coverage.xml
 *.swp
 *.swo
 
-./.volumes
+.volumes/*
