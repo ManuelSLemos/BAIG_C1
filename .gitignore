@@ -45,3 +45,4 @@ coverage.xml
 *.swo
 
 .volumes/*
+.adk/*
