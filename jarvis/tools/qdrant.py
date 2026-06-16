@@ -13,6 +13,11 @@ from qdrant_client import models
 
 from ..vector_store import get_client
 
+# 👉 IMPORTANTE para el alumno: el docstring y los type hints de cada función
+#    NO son solo documentación para humanos. ADK se los pasa al modelo para que
+#    decida cuándo y cómo llamar a la herramienta. Un buen docstring (qué hace,
+#    qué parámetros recibe) = el modelo la usa bien; uno malo = la usa mal.
+
 
 def list_collections() -> list[str]:
     """List the names of all collections in the Qdrant vector database."""
