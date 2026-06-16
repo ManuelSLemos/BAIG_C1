@@ -4,7 +4,7 @@ from google.adk.planners import BuiltInPlanner
 from google.genai import types
 
 from .instructions import SYSTEM_PROMPT
-from .tools import choose_random_name, list_collections
+from .tools import QDRANT_TOOLS, choose_random_name
 
 thinking_config = types.ThinkingConfig(
     include_thoughts=True,
@@ -21,5 +21,5 @@ root_agent = Agent(
     description='A helpful assistant for user questions.',
     instruction=SYSTEM_PROMPT,
     planner=planner,
-    tools=[choose_random_name, list_collections],
+    tools=[choose_random_name, *QDRANT_TOOLS],
 )
