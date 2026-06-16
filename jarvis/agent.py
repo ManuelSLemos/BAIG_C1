@@ -3,7 +3,7 @@ from google.adk.models.lite_llm import LiteLlm
 from google.adk.planners import BuiltInPlanner
 from google.genai import types
 
-from .instructions import SYSTEM_PROMPT
+from .context_loader import build_static_instruction, instruction_provider
 from .tools import QDRANT_TOOLS, choose_random_name
 
 thinking_config = types.ThinkingConfig(
@@ -19,7 +19,8 @@ root_agent = Agent(
     model=LiteLlm(model="ollama_chat/qwen3:0.6b"),
     name='jarvis',
     description='A helpful assistant for user questions.',
-    instruction=SYSTEM_PROMPT,
+    static_instruction=build_static_instruction(),
+    instruction=instruction_provider,
     planner=planner,
     tools=[choose_random_name, *QDRANT_TOOLS],
 )
