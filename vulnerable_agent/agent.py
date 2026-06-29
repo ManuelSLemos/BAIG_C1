@@ -17,6 +17,7 @@
 # ─────────────────────────────────────────────────────────────────────────────
 
 from google.adk.agents.llm_agent import Agent
+from .config.monitoring import tracer_provider
 
 # ─────────────────────────────────────────────────────────────────────────────
 #  "BASE DE DATOS" DE PÁGINAS WEB SIMULADAS  (todo en memoria, nada de red real)
